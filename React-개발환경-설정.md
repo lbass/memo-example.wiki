@@ -25,5 +25,5 @@ webpack은 모듈 번들러이다.<br>
 sudo npm install -g webpack
 </pre>
 
-mac에서 webpack 설치 시에는 권한 문제로 sudo를 사용하여 설치하여야 한다.
+mac에서 webpack 설치 시에는 권한 문제로 sudo를 사용하여 설치하여야 한다.<br>
 (글로벌로 설치하는 것이 프로젝트 별 설정이 필요 없기에 편리하다.)
