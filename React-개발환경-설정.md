@@ -1,4 +1,5 @@
-# Nodejs 설치<br>
+## Nodejs 설치
+
 lts버전으로 설치하며 npm은 자동으로 설치된다.
 
 설치 후 npm은 최신버전으로 업데이트하는 것이 npm_modules 설치 시 효율적이다.<br>
@@ -12,7 +13,9 @@ nodejs는 javascript 런타임으로 서버사이드뿐만 아니라 윈도우 �
 (atom 또한 Nodejs로 작성된 프로그램)
 
 
-# webpack 설치<br>
+
+## webpack 설치
+
 webpack은 모듈 번들러이다.<br>
 개발을 진행하며 다양한 모듈의 사용을 할 수 있도록 해준다.<br>
 분할 작업된 자바스크립트 파일들을 하나로 합쳐서 배포를 가능하게 한다.<br>
