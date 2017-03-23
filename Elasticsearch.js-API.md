@@ -25,3 +25,6 @@ const elasticClient = new elasticsearch.Client({
 * create와 index함수는 다음과 같은 차이가 있다.
 > create : putifabsent 방식, id가 없을 경우 오류, 중복일 경우도 오류<br>
 > index : 중복일 경우 덮어쓴다. id가 없을 경우 자동생성
+
+* search로 _id를 검색필드로 사용하는 경우 원하는 결과가 정상적으로 나오지 않는다.
+> 분석이 되지 않기 때문인데 가급적이면 메타필드는 사용하지 않는 것이 좋다. 
