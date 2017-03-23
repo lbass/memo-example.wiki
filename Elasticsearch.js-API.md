@@ -1,11 +1,12 @@
 
-elasticsearch 모듈 설치 
+### elasticsearch 모듈 설치 
 
 <pre>
 npm install --save elasticsearch
 </pre>
 
-세팅방법
+
+### 세팅방법
 <pre>
 import elasticsearch from 'elasticsearch';
 /*
@@ -17,6 +18,8 @@ const elasticClient = new elasticsearch.Client({
 });
 </pre>
 
+
+### API 사용시 주의사항
 * index 명과 type명은 소문자로 작성하여야 한다.
 
 * create와 index함수는 다음과 같은 차이가 있다.
